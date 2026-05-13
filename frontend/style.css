@@ -1,0 +1,47 @@
+:root {
+    --bg-color: #0f172a;
+    --card-bg: #1e293b;
+    --text-main: #f8fafc;
+    --text-muted: #94a3b8;
+    --accent-cpu: #38bdf8;
+    --accent-mem: #34d399;
+}
+
+body {
+    background-color: var(--bg-color);
+    color: var(--text-main);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0; padding: 20px;
+    user-select: none;
+}
+
+.container { max-width: 800px; margin: auto; }
+h1 { font-size: 24px; margin-bottom: 20px; }
+h1 span { color: var(--text-muted); font-size: 14px; font-weight: normal; margin-left: 10px; }
+
+.card {
+    background: var(--card-bg);
+    border-radius: 12px;
+    padding: 20px; margin-bottom: 20px;
+    box-shadow: 0 4px 6px -1px rgba(0,0,0,0.3);
+}
+
+.card-header {
+    display: flex; justify-content: space-between; align-items: center;
+    margin-bottom: 12px;
+}
+.card-header h2 { font-size: 16px; margin: 0; }
+.card-header span { font-weight: bold; font-family: monospace; font-size: 16px;}
+
+.progress-bar {
+    width: 100%; height: 20px;
+    background-color: #334155;
+    border-radius: 10px; overflow: hidden;
+}
+
+.fill {
+    height: 100%; width: 0%;
+    transition: width 0.3s ease-out;
+}
+.cpu-fill { background-color: var(--accent-cpu); }
+.mem-fill { background-color: var(--accent-mem); }

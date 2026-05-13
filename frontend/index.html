@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>SysMon</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>SysMon <span>Linux Resource Monitor</span></h1>
+        
+        <!-- CPU Section -->
+        <div class="card">
+            <div class="card-header">
+                <h2>CPU Usage</h2>
+                <span id="cpu-val">0.0%</span>
+            </div>
+            <div class="progress-bar">
+                <div class="fill cpu-fill" id="cpu-bar"></div>
+            </div>
+        </div>
+
+        <!-- RAM Section -->
+        <div class="card">
+            <div class="card-header">
+                <h2>Memory (RAM)</h2>
+                <span id="mem-val">0 / 0 MB (0.0%)</span>
+            </div>
+            <div class="progress-bar">
+                <div class="fill mem-fill" id="mem-bar"></div>
+            </div>
+        </div>
+    </div>
+    
+    <script src="app.js"></script>
+</body>
+</html>
